@@ -1,20 +1,20 @@
 {
  "date": "2026-12-12",
- "total_rows": 71873,
+ "total_rows": 71872,
  "chains": {
+  "byggmax_se": {
+   "products": 12345,
+   "price_changes": 0,
+   "suspicious_changes": 0,
+   "expired": 1,
+   "seconds": 5580.7
+  },
   "bauhaus_se": {
    "products": 58167,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 21,
    "seconds": 15787.4
-  },
-  "byggmax_se": {
-   "products": 12343,
-   "price_changes": 0,
-   "suspicious_changes": 0,
-   "expired": 3,
-   "seconds": 5589.9
   }
  }
 }
