@@ -1,12 +1,12 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "detail": {
   "bauhaus_se": {
-   "rows": 59438,
+   "rows": 59435,
    "complete": false
   },
   "byggmax_se": {
-   "rows": 12484,
+   "rows": 12483,
    "complete": true
   }
  }
