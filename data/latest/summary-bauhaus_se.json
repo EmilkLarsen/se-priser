@@ -2,7 +2,11 @@
  "date": "2026-12-22",
  "chains": {
   "bauhaus_se": {
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "products": 17879,
+   "price_changes": 0,
+   "suspicious_changes": 0,
+   "expired": 0,
+   "seconds": 18002.4
   }
  }
 }
