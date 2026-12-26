@@ -2,11 +2,11 @@
  "date": "2026-12-26",
  "chains": {
   "bauhaus_se": {
-   "products": 36755,
+   "products": 57228,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18002.1
+   "seconds": 15481.5
   }
  }
 }
