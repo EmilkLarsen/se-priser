@@ -3,11 +3,11 @@
  "total_rows": 71454,
  "chains": {
   "bauhaus_se": {
-   "products": 14290,
+   "products": 36755,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18003.5
+   "seconds": 18002.1
   },
   "byggmax_se": {
    "products": 12143,
