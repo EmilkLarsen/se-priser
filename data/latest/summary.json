@@ -10,7 +10,11 @@
    "seconds": 5550.0
   },
   "bauhaus_se": {
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "products": 14066,
+   "price_changes": 0,
+   "suspicious_changes": 0,
+   "expired": 0,
+   "seconds": 18001.4
   }
  }
 }
