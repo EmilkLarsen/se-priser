@@ -1,20 +1,16 @@
 {
- "date": "2027-01-01",
- "total_rows": 70900,
+ "date": "2027-01-02",
+ "total_rows": 70878,
  "chains": {
   "byggmax_se": {
    "products": 12141,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 0,
-   "seconds": 5538.6
+   "expired": 22,
+   "seconds": 5550.0
   },
   "bauhaus_se": {
-   "products": 57154,
-   "price_changes": 0,
-   "suspicious_changes": 0,
-   "expired": 162,
-   "seconds": 16635.7
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   }
  }
 }
